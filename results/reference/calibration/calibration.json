@@ -1,0 +1,62 @@
+{
+  "settings": {
+    "max_depth": 5,
+    "min_samples_leaf": 6,
+    "random_state": 916
+  },
+  "sklearn": "1.9.1",
+  "features": [
+    "estimated_fraction",
+    "seq_cost",
+    "idx_cost",
+    "bitmap_cost",
+    "ordered"
+  ],
+  "targets": [
+    "seq_ms",
+    "idx_ms",
+    "bitmap_ms"
+  ],
+  "train_seeds": [
+    11,
+    22
+  ],
+  "validation_seed": 33,
+  "best_selective": {
+    "policy": "selective",
+    "threshold": 1.15,
+    "calls": 17,
+    "fastest": 65,
+    "scan_ms": 60.736000000000004,
+    "inference_ms": 1.415,
+    "score_ms": 62.151
+  },
+  "selected": {
+    "policy": "selective",
+    "threshold": 1.15,
+    "calls": 17,
+    "fastest": 65,
+    "scan_ms": 60.736000000000004,
+    "inference_ms": 1.415,
+    "score_ms": 62.151
+  },
+  "never": {
+    "policy": "never",
+    "threshold": null,
+    "calls": 0,
+    "fastest": 56,
+    "scan_ms": 63.877,
+    "inference_ms": 0.0,
+    "score_ms": 63.877
+  },
+  "always": {
+    "policy": "always",
+    "threshold": null,
+    "calls": 84,
+    "fastest": 79,
+    "scan_ms": 59.421,
+    "inference_ms": 6.9972,
+    "score_ms": 66.4182
+  },
+  "score_definition": "Sum of selected scan medians plus median single-query prediction times. Excludes planning and cost acquisition."
+}

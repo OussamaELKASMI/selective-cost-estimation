@@ -1,0 +1,4 @@
+distribution,rows,native_choice,lowest_median,gap_ms,Native_ms,Seq Scan_ms,Index Scan_ms,Bitmap Heap Scan_ms
+Uniform,3071,Bitmap Heap Scan,Index Scan,0.3440000000000001,0.724,2.334,1.848,2.192
+Moderate Skew,9372,Bitmap Heap Scan,Bitmap Heap Scan,0.0,1.732,3.672,4.72,2.068
+High Skew,16841,Seq Scan,Bitmap Heap Scan,1.448,3.684,4.244,4.532,2.796

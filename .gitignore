@@ -1,0 +1,50 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Testing and linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+.pgpass
+pgpass.conf
+*.key
+*.pem
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated experimental results
+/results/generated/
+
+# Compressed files and local archives
+/.archive/
+*.zip
+*.rar
+*.7z
+
+# Generated machine learning models
+*.joblib
+
+# Preserve the original trained reference model
+!results/reference/training/scan_tree.joblib
+
+# Logs and temporary files
+*.log
+*.tmp

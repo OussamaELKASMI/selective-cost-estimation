@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "max_depth": 5,
+    "min_samples_leaf": 6,
+    "random_state": 916
+  },
+  "features": [
+    "estimated_fraction",
+    "seq_cost",
+    "idx_cost",
+    "bitmap_cost",
+    "ordered"
+  ],
+  "targets": [
+    "seq_ms",
+    "idx_ms",
+    "bitmap_ms"
+  ],
+  "sklearn": "1.9.1",
+  "training_cases": 168,
+  "training_seeds": [
+    11,
+    22
+  ],
+  "diagnostic": "leave one training seed out"
+}

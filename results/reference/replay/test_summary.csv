@@ -1,0 +1,4 @@
+policy,threshold,calls,fastest,scan_ms,inference_ms,score_ms
+never,,0,157,189.832,0.0,189.832
+always,,252,228,178.0765,18.8412,196.91770000000002
+selective,1.15,53,186,181.0995,3.9613,185.0608

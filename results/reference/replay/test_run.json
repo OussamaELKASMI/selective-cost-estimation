@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "max_depth": 5,
+    "min_samples_leaf": 6,
+    "random_state": 916
+  },
+  "threshold": 1.15,
+  "sklearn": "1.9.1",
+  "features": [
+    "estimated_fraction",
+    "seq_cost",
+    "idx_cost",
+    "bitmap_cost",
+    "ordered"
+  ],
+  "seeds": [
+    44,
+    55,
+    66
+  ],
+  "policies": [
+    {
+      "policy": "never",
+      "threshold": null,
+      "calls": 0,
+      "fastest": 157,
+      "scan_ms": 189.832,
+      "inference_ms": 0.0,
+      "score_ms": 189.832
+    },
+    {
+      "policy": "always",
+      "threshold": null,
+      "calls": 252,
+      "fastest": 228,
+      "scan_ms": 178.0765,
+      "inference_ms": 18.8412,
+      "score_ms": 196.91770000000002
+    },
+    {
+      "policy": "selective",
+      "threshold": 1.15,
+      "calls": 53,
+      "fastest": 186,
+      "scan_ms": 181.0995,
+      "inference_ms": 3.9613,
+      "score_ms": 185.0608
+    }
+  ]
+}

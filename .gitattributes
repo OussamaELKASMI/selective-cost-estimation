@@ -1,0 +1,4 @@
+/results/reference/** -text
+/results/pilot/** -text
+/figures/** -text
+*.joblib binary

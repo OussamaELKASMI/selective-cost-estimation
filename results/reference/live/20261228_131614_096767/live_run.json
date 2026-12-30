@@ -1,0 +1,54 @@
+{
+  "server": "18.3",
+  "sklearn": "1.9.1",
+  "settings": {
+    "max_depth": 5,
+    "min_samples_leaf": 6,
+    "random_state": 916
+  },
+  "threshold": 1.15,
+  "repeats": 30,
+  "warmups": 5,
+  "summary": [
+    {
+      "policy": "native",
+      "cases": 252,
+      "ml_calls": 0,
+      "wall_sum_ms": 875.96375,
+      "p95_ms": 12.83061,
+      "mean_acquire_ms": 0.0,
+      "mean_decision_ms": 0.0,
+      "cache_flags": 0
+    },
+    {
+      "policy": "cost_only",
+      "cases": 252,
+      "ml_calls": 0,
+      "wall_sum_ms": 1029.0742500000001,
+      "p95_ms": 13.088565000000001,
+      "mean_acquire_ms": 0.7170392857142858,
+      "mean_decision_ms": 0.0010339285714285715,
+      "cache_flags": 0
+    },
+    {
+      "policy": "always",
+      "cases": 252,
+      "ml_calls": 252,
+      "wall_sum_ms": 1086.91915,
+      "p95_ms": 13.585189999999999,
+      "mean_acquire_ms": 0.7149791666666667,
+      "mean_decision_ms": 0.1841718253968254,
+      "cache_flags": 0
+    },
+    {
+      "policy": "selective",
+      "cases": 252,
+      "ml_calls": 53,
+      "wall_sum_ms": 1046.22085,
+      "p95_ms": 13.040614999999999,
+      "mean_acquire_ms": 0.717513492063492,
+      "mean_decision_ms": 0.04639880952380952,
+      "cache_flags": 0
+    }
+  ]
+}

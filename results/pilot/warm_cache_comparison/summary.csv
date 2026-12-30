@@ -1,0 +1,4 @@
+temp_buffers,warmups,repeats,runs_with_reads,ties,Seq Scan_wins,Index Scan_wins,Bitmap Heap Scan_wins,distribution,rows,native_choice,lowest_median,gap_ms,Native_ms,Seq Scan_ms,Index Scan_ms,Bitmap Heap Scan_ms
+64MB,5,30,0,0,0,9,21,Uniform,3071,Bitmap Heap Scan,Bitmap Heap Scan,0.0,0.5965,2.016,0.772,0.6815
+64MB,5,30,0,0,0,4,26,Moderate Skew,9372,Bitmap Heap Scan,Bitmap Heap Scan,0.0,1.4355,2.401,2.082,1.4064999999999999
+64MB,5,30,0,0,3,0,27,High Skew,16841,Seq Scan,Bitmap Heap Scan,0.5509999999999997,2.5365,2.5404999999999998,3.68,1.9895
